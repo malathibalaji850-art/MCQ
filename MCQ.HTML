@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample MCQ Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 20px;
+        }
+
+        .quiz-container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .question {
+            margin: 20px 0;
+        }
+
+        .question p {
+            font-weight: bold;
+        }
+
+        .options label {
+            display: block;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 150px;
+            margin: 30px auto;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            text-align: center;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Basic HTML & CSS MCQ Quiz</h1>
+
+    <form>
+        <!-- Question 1 -->
+        <div class="question">
+            <p>1. What does HTML stand for?</p>
+            <div class="options">
+                <label><input type="radio" name="q1"> HighText Machine Language</label>
+                <label><input type="radio" name="q1"> HyperText and Links Markup</label>
+                <label><input type="radio" name="q1"> HyperText Markup Language</label>
+                <label><input type="radio" name="q1"> None of these</label>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+            <p>2. Which tag is used for inserting an image in HTML?</p>
+            <div class="options">
+                <label><input type="radio" name="q2"> &lt;img&gt;</label>
+                <label><input type="radio" name="q2"> &lt;image&gt;</label>
+                <label><input type="radio" name="q2"> &lt;pic&gt;</label>
+                <label><input type="radio" name="q2"> &lt;src&gt;</label>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+            <p>3. Which property is used to change text color in CSS?</p>
+            <div class="options">
+                <label><input type="radio" name="q3"> font-color</label>
+                <label><input type="radio" name="q3"> text-color</label>
+                <label><input type="radio" name="q3"> color</label>
+                <label><input type="radio" name="q3"> background-color</label>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+            <p>4. What tag is used to create a hyperlink in HTML?</p>
+            <div class="options">
+                <label><input type="radio" name="q4"> &lt;a&gt;</label>
+                <label><input type="radio" name="q4"> &lt;link&gt;</label>
+                <label><input type="radio" name="q4"> &lt;href&gt;</label>
+                <label><input type="radio" name="q4"> &lt;ul&gt;</label>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+            <p>5. What is the correct way to apply a background color in CSS?</p>
+            <div class="options">
+                <label><input type="radio" name="q5"> background-color: blue;</label>
+                <label><input type="radio" name="q5"> bg-color: blue;</label>
+                <label><input type="radio" name="q5"> color-background: blue;</label>
+                <label><input type="radio" name="q5"> background:color blue;</label>
+            </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+            <p>6. Which HTML tag is used to create a table?</p>
+            <div class="options">
+                <label><input type="radio" name="q6"> &lt;table&gt;</label>
+                <label><input type="radio" name="q6"> &lt;tab&gt;</label>
+                <label><input type="radio" name="q6"> &lt;tbl&gt;</label>
+                <label><input type="radio" name="q6"> &lt;data&gt;</label>
+            </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+            <p>7. How do you insert a line break in HTML?</p>
+            <div class="options">
+                <label><input type="radio" name="q7"> &lt;br&gt;</label>
+                <label><input type="radio" name="q7"> &lt;break&gt;</label>
+                <label><input type="radio" name="q7"> &lt;lb&gt;</label>
+                <label><input type="radio" name="q7"> &lt;newline&gt;</label>
+            </div>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+            <p>8. What CSS property is used to center text?</p>
+            <div class="options">
+                <label><input type="radio" name="q8"> align</label>
+                <label><input type="radio" name="q8"> text-align</label>
+                <label><input type="radio" name="q8"> center</label>
+                <label><input type="radio" name="q8"> text-center</label>
+            </div>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question">
+            <p>9. Which HTML tag is used to define a paragraph?</p>
+            <div class="options">
+                <label><input type="radio" name="q9"> &lt;para&gt;</label>
+                <label><input type="radio" name="q9"> &lt;p&gt;</label>
+                <label><input type="radio" name="q9"> &lt;text&gt;</label>
+                <label><input type="radio" name="q9"> &lt;paragraph&gt;</label>
+            </div>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question">
+            <p>10. Which is the correct HTML element for the largest heading?</p>
+            <div class="options">
+                <label><input type="radio" name="q10"> &lt;heading&gt;</label>
+                <label><input type="radio" name="q10"> &lt;h6&gt;</label>
+                <label><input type="radio" name="q10"> &lt;h1&gt;</label>
+                <label><input type="radio" name="q10"> &lt;head&gt;</label>
+            </div>
+        </div>
+
+        <button class="submit-btn" type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
